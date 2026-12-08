@@ -55,7 +55,7 @@ runs:
 
     - name: Clean up artifact
       if: ${{ inputs.deleteArtifactAfterPublish == 'true' }}
-      uses: joernott/rm-artifact@94e36e1e134086204a17c8983084ab2bea73d4b1 # v1.0.9
+      uses: joernott/rm-artifact@f7f7e308b4881f3cadc81e89913bfdaf900cc7ef # v2.0.2
       with:
         name: ${{ inputs.artifactName }}
         useGlob: false
