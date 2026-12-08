@@ -1,7 +1,7 @@
 {
   extends: [
-    "github>TilloTech/platform-renovate-config",
-    "github>TilloTech/platform-renovate-config:automerge-github-actions",
+    "github>TilloTech/platform-renovate-config#v1.0.0",
+    "github>TilloTech/platform-renovate-config:automerge-github-actions#v1.0.0",
     "github>TilloTech/tillo-platform-helm-library//.github/renovate/custom-managers.json5",
   ],
   packageRules: [
