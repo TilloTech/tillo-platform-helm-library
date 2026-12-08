@@ -47,7 +47,7 @@ jobs:
           fi
 
       - name: Install kubectl matching k8s version
-        uses: yokawasa/action-setup-kube-tools@3e3886c11bfa25fe33f8eb90f59542dd151da442 # v0.13.1
+        uses: yokawasa/action-setup-kube-tools@f8b2f6cdd1eb8575530049beacfe5d04c0ea8944 # v0.14.1
         with:
           setup-tools: |
             kubectl
