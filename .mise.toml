@@ -16,7 +16,7 @@ uv = 'latest'
 "aqua:helm" = "3.19.4"
 "aqua:helm/chart-testing" = "3.14.0"
 "aqua:mikefarah/yq" = "4.50.1"
-"cargo:schematools-cli" = "0.22.0"
+"cargo:schematools-cli" = "1.1.0"
 "pipx:yamllint" = "1.37.1"
 "pipx:yamale" = "6.1.0"
 
