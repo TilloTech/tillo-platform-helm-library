@@ -49,13 +49,13 @@ runs:
 
     - name: Deploy to GitHub Pages
       id: deploy-gh-pages
-      uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+      uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
       with:
         artifact_name: ${{ inputs.artifactName }}
 
     - name: Clean up artifact
       if: ${{ inputs.deleteArtifactAfterPublish == 'true' }}
-      uses: joernott/rm-artifact@94e36e1e134086204a17c8983084ab2bea73d4b1 # v1.0.9
+      uses: joernott/rm-artifact@c166aca468f53d8bbeecd820c81731d007494267 # v1.0.6
       with:
         name: ${{ inputs.artifactName }}
         useGlob: false
